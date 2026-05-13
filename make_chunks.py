@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-INPUT_FILE = "greece-on-display.json"
+INPUT_FILE = "json/greece-on-display.json"
 OUTPUT_FILE = "greece-on-display-chunked.json"
 
 CORE_FACT_FIELDS = [
